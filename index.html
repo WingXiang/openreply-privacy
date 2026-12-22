@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="數位顧問 Wing 使用 OpenReply 處理 Instagram 與 Facebook 粉絲專頁留言的方式、保存範圍及資料刪除管道。 OpenReply privacy and data deletion instructions.">
+<title>OpenReply ｜ 隱私權政策與資料刪除說明</title>
+<style>
+:root{color-scheme:light;--blue:#163e70;--line:#dbe4ef;--muted:#50647b;--gold:#b38531}
+*{box-sizing:border-box}
+body{margin:0;background:#fbfcfe;color:#1e3044;font:16px/1.85 "Segoe UI","Microsoft JhengHei",system-ui,sans-serif;overflow-wrap:anywhere}
+main{margin:auto;max-width:800px;padding:30px 26px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:20px}
+strong.brand{font-size:22px;letter-spacing:-.5px;color:var(--blue);border-left:5px solid var(--gold);padding-left:12px;line-height:1.15}
+.langbar{display:flex;gap:4px}
+button{font:inherit;font-size:14px;line-height:1.4;padding:8px 12px;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--blue)}
+button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}
+a{color:#125490;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2{color:var(--blue);line-height:1.4}
+h1{font-size:clamp(25px,4vw,34px);margin:32px 0 6px}
+h2{font-size:21px;margin:32px 0 10px}
+.meta{font-size:14px;color:var(--muted);margin:0 0 20px}
+ul,ol{padding-left:1.5em}li{margin:7px 0}p{margin:9px 0}
+aside{border-left:4px solid var(--gold);background:#f1f5fa;padding:18px 20px;margin-top:32px;scroll-margin-top:20px}
+aside h2{margin:0 0 12px}
+[hidden]{display:none!important}
+footer{border-top:1px solid var(--line);margin-top:32px;padding-top:16px;color:var(--muted);font-size:14px}
+@media(max-width:480px){main{padding:22px 17px 44px}aside{padding:16px}strong.brand{font-size:20px}button{padding:8px 9px}}
+@media print{.langbar{display:none}main{max-width:none;padding:0}aside{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><strong class="brand">OpenReply</strong><nav class="langbar" aria-label="選擇語言 / Language" hidden><button type="button" lang="zh-Hant" data-set="zh" aria-pressed="true">繁體中文</button><button type="button" lang="en" data-set="en" aria-pressed="false">English</button></nav></header>
+<article lang="zh-Hant" data-lang="zh">
+<h1>隱私權政策與資料刪除說明</h1>
+<p class="meta">數位顧問 Wing　·　更新於 2026 年 12 月 22 日</p>
+<p>數位顧問 Wing 使用 OpenReply 處理自己管理的 Instagram 專業帳號與 Facebook 粉絲專頁上的留言。當你在指定貼文留言，系統可能依照關鍵字，透過 Meta 的官方介面傳送一則私人回覆。</p>
+<p><a href="#deletion">想查詢或刪除資料？查看申請方式</a></p>
+<h2>我們會處理哪些資料？</h2>
+<ul>
+<li><strong>留言與互動。</strong>系統接收 Meta 傳來的事件，包括留言文字、帳號名稱或識別碼、貼文及留言識別碼、時間，以及啟用訊息功能時的相關訊息內容。這些資料用來判斷回覆條件、找到對應留言及處理回覆。</li>
+<li><strong>私訊與發送紀錄。</strong>系統會處理回覆範本、發送時間、訊息識別碼、結果及錯誤資訊，供確認傳送狀態、防止重複發送及排除故障。</li>
+<li><strong>管理者資料。</strong>系統會使用管理者登入信箱、授權帳號與粉絲專頁識別碼、加密保存的存取權杖及規則設定，供登入、連接帳號及執行授權的操作。留言者無須提供密碼或權杖。</li>
+</ul>
+<h2>資料交給誰，保存多久？</h2>
+<p>Meta 提供帳號授權、留言通知與訊息傳送。ngrok 透過 HTTPS 轉送登入回呼及事件通知。OpenReply 的資料庫與背景服務在數位顧問 Wing 管理的電腦上運作。連線權杖以 AES-256-GCM 加密保存，管理介面限本機使用。</p>
+<p>雙平台回覆功能會在運作時清除超過 30 天的發送工作紀錄。原有 Instagram 事件、留言與發送紀錄另行保存，沒有套用同一項自動清除期限。管理者解除連接會停止使用該連線，歷史資料可依下方方式申請刪除。</p>
+<p>本說明頁由 GitHub Pages 提供，主機可能記錄連線資訊。本頁只在瀏覽器記住語言選擇，沒有帳號登入、資料上傳或留言表單。</p>
+<aside id="deletion">
+<h2>如何查詢、更正、停止使用或刪除資料</h2>
+<ol>
+<li>請寄信給數位顧問 Wing，信箱為 <a href="mailto:wingxiang.work@gmail.com">wingxiang.work@gmail.com</a>。主旨請寫「OpenReply 資料申請」。</li>
+<li>請註明平台、帳號名稱、想處理的項目，以及貼文連結或大約的留言日期。請勿附上密碼、權杖、驗證碼或身分證件。</li>
+<li>我們會核對你與該筆互動的關係，必要時請你透過原帳號確認。確認後會處理申請，以電子郵件回覆結果，並說明任何依法需要保留的部分。</li>
+</ol>
+<p>本申請適用於數位顧問 Wing 保存的資料。若要移除平台上的原留言或對話，請另在 Instagram 或 Facebook 使用該平台的刪除功能。</p>
+</aside>
+</article>
+<article lang="en" data-lang="en">
+<h1>Privacy policy and data deletion</h1>
+<p class="meta">數位顧問 Wing · Updated December 22, 2026</p>
+<p>數位顧問 Wing operates this instance of OpenReply for the Instagram professional accounts and Facebook Pages it manages. When your comment on a selected post matches a keyword, OpenReply may send you a private reply through Meta’s official APIs.</p>
+<p><a href="#delete-data">Request access to your data or ask us to delete it</a></p>
+<h2>Information we process</h2>
+<ul>
+<li><strong>Comments and interactions.</strong> Events from Meta may contain your comment, username or account ID, post and comment IDs, timestamps and relevant message content when messaging features are enabled. We use these details to check the reply conditions and respond to the correct interaction.</li>
+<li><strong>Replies and delivery.</strong> We process reply templates, timestamps, message IDs, delivery results and errors to check delivery, prevent duplicate replies and troubleshoot failures.</li>
+<li><strong>Administrator information.</strong> The service uses an administrator’s sign-in email, connected account and Page IDs, encrypted access tokens and rule settings to authenticate administrators, connect accounts and run authorized actions. Commenters do not need to provide passwords or tokens.</li>
+</ul>
+<h2>Service providers, storage and retention</h2>
+<p>Meta handles authorization, comment events and messaging. ngrok relays login callbacks and event notifications over HTTPS. The database and background services run on a computer managed by 數位顧問 Wing. Access tokens are encrypted at rest using AES-256-GCM. The administration interface is restricted to the local computer.</p>
+<p>During operation, the shared Instagram and Facebook reply feature clears delivery jobs older than 30 days. Separately stored Instagram events, comments and delivery logs have no equivalent automatic deletion period. Disconnecting an account stops use of that connection. You can request deletion of existing records below.</p>
+<p>GitHub Pages hosts this notice and may log connection details. This page stores your language preference in your browser. It has no sign-in, upload or comment form.</p>
+<aside id="delete-data">
+<h2>Access, correction, restriction and deletion requests</h2>
+<ol>
+<li>Email 數位顧問 Wing at <a href="mailto:wingxiang.work@gmail.com">wingxiang.work@gmail.com</a> with the subject “OpenReply data request”.</li>
+<li>Include the platform, username, what you would like us to do, and the post link or approximate comment date. Please leave out passwords, tokens, verification codes and identity documents.</li>
+<li>We check that the interaction is yours and may ask you to confirm from the original account. After verification, we process your request and email you the result, explaining any data we must retain by law.</li>
+</ol>
+<p>Requests cover records held by 數位顧問 Wing. To remove your original comment or conversation on Instagram or Facebook, use the deletion controls on that platform.</p>
+</aside>
+</article>
+<footer>OpenReply　·　數位顧問 Wing　·　<a href="mailto:wingxiang.work@gmail.com">wingxiang.work@gmail.com</a></footer>
+</main>
+<script>
+(function(){
+ const buttons=document.querySelectorAll('[data-set]'), key='openreply-privacy-lang';
+ function apply(lang){
+   document.documentElement.lang=lang==='en'?'en':'zh-Hant';
+   document.querySelectorAll('[data-lang]').forEach(x=>{x.hidden=x.dataset.lang!==lang});
+   buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===lang)));
+   document.title='OpenReply ｜ '+document.querySelector('[data-lang]:not([hidden]) h1').textContent;
+   try{localStorage.setItem(key,lang)}catch{}
+ }
+ let lang=new URLSearchParams(location.search).get('lang');
+ if(!['en','zh'].includes(lang)){try{lang=localStorage.getItem(key)}catch{}}
+ if(location.hash==='#deletion')lang='zh';
+ if(location.hash==='#delete-data')lang='en';
+ apply(lang==='en'?'en':'zh');
+ document.querySelector('.langbar').hidden=false;
+ buttons.forEach(b=>b.addEventListener('click',()=>{
+  let next=b.dataset.set, url=new URL(location.href);
+  url.searchParams.set('lang',next);
+  if(url.hash)url.hash=next==='en'?'delete-data':'deletion';
+  apply(next);
+  try{history.replaceState(null,'',url)}catch{}
+ }));
+}());
+</script>
+</body>
+</html>
